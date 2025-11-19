@@ -1,0 +1,32 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+.venv/
+venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python env files
+.env
+env/
+
+# Editor directories
+.vscode/
+.idea/
+
+# SQLite database and secret key (never commit keys or DB with secrets)
+data.db
+secret.key
+
+# Logs
+*.log

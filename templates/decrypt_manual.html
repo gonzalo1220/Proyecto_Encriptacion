@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h3>Desencriptar texto pegado</h3>
+  <p class="small-muted">Pega aquí el texto encriptado (Base64) y presiona "Desencriptar". Intentaremos con tu clave privada ECC y, si falla, con la clave simétrica.</p>
+
+  <form method="post">
+    <div class="mb-3">
+      <label class="form-label">Texto encriptado (Base64)</label>
+      <textarea name="ciphertext" class="form-control" rows="6" required>{{ ciphertext or '' }}</textarea>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Contraseña de cuenta</label>
+      <input type="password" name="account_password" class="form-control" required>
+    </div>
+    <button class="btn btn-primary">Desencriptar</button>
+  </form>
+
+  {% if result is defined %}
+    <div class="mt-3 card card-custom p-3">
+      <h5>Resultado</h5>
+      <div class="small-muted">{{ result or '(vacío)' }}</div>
+    </div>
+  {% endif %}
+
+{% endblock %}

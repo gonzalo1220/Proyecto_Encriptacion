@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h3>Verificar identidad</h3>
+  <p class="small-muted">Para desencriptar la contraseña, ingresa tu contraseña de cuenta para verificar que eres el propietario.</p>
+
+  <form method="post">
+    <input type="hidden" name="pwd_id" value="{{ pwd_id }}">
+    <div class="mb-3">
+      <label class="form-label">Contraseña de cuenta</label>
+      <input type="password" name="account_password" class="form-control" required>
+    </div>
+    <button class="btn btn-primary">Verificar y desencriptar</button>
+    <a class="btn btn-link" href="/dashboard">Cancelar</a>
+  </form>
+
+{% endblock %}
